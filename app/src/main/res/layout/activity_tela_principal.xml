@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".TelaPrincipal">
+
+    <!-- Sol grande atrás do título -->
+    <ImageView
+        android:id="@+id/dec_sol"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="-30dp"
+        android:alpha="0.35"
+        android:src="@drawable/ic_sun"
+        app:tint="@color/bege"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Folha grande no canto esquerdo abaixo -->
+    <ImageView
+        android:id="@+id/dec_folha_esq"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:layout_marginStart="-20dp"
+        android:rotation="-30"
+        android:src="@drawable/ic_leaf"
+        app:tint="@color/roxo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Folha menor no canto direito abaixo (espelhada) -->
+    <ImageView
+        android:id="@+id/dec_folha_dir"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginEnd="-15dp"
+        android:layout_marginBottom="40dp"
+        android:rotation="200"
+        android:src="@drawable/ic_leaf"
+        app:tint="@color/lilas"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Folha pequena no topo direito -->
+    <ImageView
+        android:id="@+id/dec_folha_topo_dir"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="200dp"
+        android:layout_marginEnd="30dp"
+        android:rotation="45"
+        android:src="@drawable/ic_leaf"
+        app:tint="@color/roxo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Ícone de Perfil no canto superior direito -->
+    <ImageView
+        android:id="@+id/ic_perfil"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="24dp"
+        android:src="@drawable/person"
+        app:tint="@color/rosa"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/text_boas_vindas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AgroPedro"
+        android:textColor="@color/rosa"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        android:layout_marginTop="80dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/text_subtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Do campo para o seu negócio"
+        android:textColor="@color/roxo"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_boas_vindas" />
+
+    <!-- Menu de opções -->
+    <LinearLayout
+        android:id="@+id/linearLayout_opcoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@+id/text_subtitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/bt_buques"
+            style="@style/button"
+            android:text="Sementes &amp; Mudas" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/bt_plantas"
+            style="@style/button"
+            android:text="Insumos &amp; Fertilizantes" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/bt_presentes"
+            style="@style/button"
+            android:text="Maquinário Agrícola" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

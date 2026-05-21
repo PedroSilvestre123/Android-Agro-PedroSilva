@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "23569508398",
+    "project_id": "projeto-imepac-pedro-silvestre",
+    "storage_bucket": "projeto-imepac-pedro-silvestre.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23569508398:android:a182317fb48c99ece397bf",
+        "android_client_info": {
+          "package_name": "br.com.faculdade.imepac"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf1WqTGJO0tsUyRvX9aXa64NU1ahmPA-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
